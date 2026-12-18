@@ -6,18 +6,24 @@
 
 最快<strong>30秒</strong>部署的热点助手 —— 告别无效刷屏，只看真正关心的新闻资讯
 
-<a href="https://trendshift.io/repositories/14726" target="_blank"><img src="https://trendshift.io/api/badge/repositories/14726" alt="sansan0%2FTrendRadar | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendradar.sandev.cc/zh/" title="TrendRadar 官方网站"><strong>🌐 官方网站</strong></a> · <a href="https://trendradar.sandev.cc/zh/docs/quick-start/" title="TrendRadar 官网文档"><strong>📖 官网文档</strong></a> · <a href="https://trendradar.sandev.cc/zh/docs/self-hosted-sources/" title="AI 自建热榜数据源"><strong>AI 自建热榜数据源</strong></a>
+
+<a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="sansan0%2FTrendRadar | Trendshift" width="250" height="55"/></a>
 
 
 [![GitHub Stars](https://img.shields.io/github/stars/sansan0/TrendRadar?style=flat-square&logo=github&color=yellow)](https://github.com/sansan0/TrendRadar/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/sansan0/TrendRadar?style=flat-square&logo=github&color=blue)](https://github.com/sansan0/TrendRadar/network/members)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v6.10.0-blue.svg)](https://github.com/sansan0/TrendRadar)
-[![MCP](https://img.shields.io/badge/MCP-v4.1.0-green.svg)](https://github.com/sansan0/TrendRadar)
+[![Version](https://img.shields.io/badge/version-v6.12.0-blue.svg)](https://github.com/sansan0/TrendRadar)
+[![MCP](https://img.shields.io/badge/MCP-v4.2.0-green.svg)](https://github.com/sansan0/TrendRadar)
 [![Docker Pulls](https://img.shields.io/docker/pulls/wantcat/trendradar?style=flat-square&logo=docker&logoColor=white&label=TrendRadar%20Pulls&color=2496ED)](https://hub.docker.com/r/wantcat/trendradar)
 [![Docker Pulls](https://img.shields.io/docker/pulls/wantcat/trendradar-mcp?style=flat-square&logo=docker&logoColor=white&label=MCP%20Pulls&color=2496ED)](https://hub.docker.com/r/wantcat/trendradar-mcp)
-[![RSS](https://img.shields.io/badge/RSS-订阅源支持-orange.svg?style=flat-square&logo=rss&logoColor=white)](https://github.com/sansan0/TrendRadar)
-[![AI翻译](https://img.shields.io/badge/AI-多语言推送-purple.svg?style=flat-square)](https://github.com/sansan0/TrendRadar)
+[![RSS](https://img.shields.io/badge/RSS-订阅源支持-orange.svg?style=flat-square&logo=rss&logoColor=white)](#rss-订阅源支持v450-新增)
+[![联网搜索](https://img.shields.io/badge/联网搜索-定向主题追踪-F59E0B.svg?style=flat-square)](#联网搜索支持v6120-新增)
+[![AI翻译](https://img.shields.io/badge/AI-多语言推送-purple.svg?style=flat-square)](#ai-多语言翻译v520-新增)
+[![MCP Support](https://img.shields.io/badge/MCP-AI分析支持-FF6B6B?style=flat-square&logo=ai&logoColor=white)](#-mcp-客户端)
+[![AI分析推送](https://img.shields.io/badge/AI-分析推送-FF6B6B?style=flat-square&logo=openai&logoColor=white)](#ai-分析推送v500-新增)
+[![AI智能筛选](https://img.shields.io/badge/AI-智能筛选新闻-9B59B6?style=flat-square&logo=openai&logoColor=white)](#ai-智能筛选新闻v650-新增)
 
 [![企业微信通知](https://img.shields.io/badge/企业微信-通知-00D4AA?style=flat-square)](https://work.weixin.qq.com/)
 [![个人微信通知](https://img.shields.io/badge/个人微信-通知-00D4AA?style=flat-square)](https://weixin.qq.com/)
@@ -31,12 +37,11 @@
 [![通用Webhook](https://img.shields.io/badge/通用-Webhook-607D8B?style=flat-square&logo=webhook&logoColor=white)](#)
 
 
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-自动化-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/sansan0/TrendRadar)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-自动化-2088FF?style=flat-square&logo=github-actions&logoColor=white)](#-快速开始)
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-部署-4285F4?style=flat-square&logo=github&logoColor=white)](https://sansan0.github.io/TrendRadar)
-[![Docker](https://img.shields.io/badge/Docker-部署-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/wantcat/trendradar)
-[![MCP Support](https://img.shields.io/badge/MCP-AI分析支持-FF6B6B?style=flat-square&logo=ai&logoColor=white)](https://modelcontextprotocol.io/)
-[![AI分析推送](https://img.shields.io/badge/AI-分析推送-FF6B6B?style=flat-square&logo=openai&logoColor=white)](#)
-[![AI智能筛选](https://img.shields.io/badge/AI-智能筛选新闻-9B59B6?style=flat-square&logo=openai&logoColor=white)](#)
+[![Docker](https://img.shields.io/badge/Docker-部署-2496ED?style=flat-square&logo=docker&logoColor=white)](#6-docker-部署)
+[![本地部署](https://img.shields.io/badge/本地-部署-28A745?style=flat-square&logo=python&logoColor=white)](#local-deploy)
+[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-部署-F38020?style=flat-square&logo=cloudflare&logoColor=white)](#cloudflare-deploy)
 
 </div>
 
@@ -59,8 +64,8 @@
 |   |   |   |
 |:---:|:---:|:---:|
 | [🚀 **快速开始**](#-快速开始) | [AI 智能分析](#-ai-智能分析) | [⚙️ **配置详解**](#配置详解) |
-| [Docker部署](#6-docker-部署) | [MCP客户端](#-mcp-客户端) | [📝 **更新日志**](#-更新日志) |
-| [🎯 **核心功能**](#-核心功能) | [☕ **支持项目**](#-支持项目) | [📚 **项目相关**](#-项目相关) |
+| [Docker部署](#6-docker-部署) / [本地部署](#local-deploy) | [MCP客户端](#-mcp-客户端) | [📝 **更新日志**](#-更新日志) |
+| [🎯 **核心功能**](#-核心功能) | [💬 **社区交流**](#community) | [📚 **项目相关**](#-项目相关) |
 
 </div>
 
@@ -186,32 +191,17 @@
 
 ## 🪄 赞助商
 
-<div align="center">
+> **[DeepSider API](https://www.deepsiderapi.com/?utm_source=trendradar)** 提供统一的 AI API 接入服务，一个 API Key 即可调用 GPT、Claude、Gemini、DeepSeek 等主流模型。非号池，非逆向，大厂官方渠道。支持按量计费与实时用量监控，方便为你的自动化工作流接入 AI。
 
-> **虚位以待**
->
-> 有意赞助？在微信公众号中触发自动回复，即可获取我的联系方式
-
-</div>
+<a href="https://www.deepsiderapi.com/?utm_source=trendradar"><img src="_image/banner-deepsider.webp" alt="DeepSider API：一个 API Key，连接全球主流 AI 模型；非号池，非逆向，大厂官方渠道" width="100%"></a>
 
 <br>
 
-<a name="-支持项目"></a>
+<p align="center">
+<a href="https://trendradar.sandev.cc/zh/sponsors/">有意赞助？点击查看赞助与合作详情</a>
+</p>
 
-### ❤️ 觉得好用？支持一下
-
-> 若 TrendRadar 曾为你捕捉价值，不妨为它注入动力，助其持续进化
->
-> 金额随意，1 元也是对开源的鼓励。欢迎在赞赏时备注留言 (´▽`ʃ♡ƪ)
-
-<div align="center">
-
-| 微信赞赏 | 支付宝赞赏 |
-|:---:|:---:|
-| <img src="https://cdn-1258574687.cos.ap-shanghai.myqcloud.com/img/%2F2025%2F07%2F17%2F2ae0a88d98079f7e876c2b4dc85233c6-9e8025.JPG" width="240" alt="微信赞赏"> | <img src="https://cdn-1258574687.cos.ap-shanghai.myqcloud.com/img/%2F2025%2F07%2F17%2F1ed4f20ab8e35be51f8e84c94e6e239b4-fe4947.JPG" width="240" alt="支付宝赞赏"> |
-
-</div>
-
+<br>
 
 ### 🤝 二次开发与引用
 
@@ -220,22 +210,47 @@
 这将有助于项目的持续维护和社区发展，感谢你的尊重与支持！❤️
 
 
-### 💬 交流与反馈
+<a name="community"></a>
+
+### 💬 社区交流
 
 - **GitHub Issues**：适合具体的技术问题。提问时请提供完整信息（截图、错误日志等），有助于快速定位。
 - **公众号交流**：建议优先在相关文章下的留言区交流。若需后台提问，**先点赞/推荐**文章是最好的"敲门砖"，我在后台都能感受到这份心意哟 (´▽`ʃ♡ƪ)。
-- **QQ 群交流**：关注公众号，回复「**交流群**」即可加入。无论你是 AI 小白还是硬核开发者，想求助技术问题还是分享折腾心得，这里都欢迎你。群里主打互助交流和灵感碰撞，入群请先看群公告；提问时描述清楚问题、附上截图，群友有空就会帮忙，大家的实战经验往往比我一个人更快更全面 🤝
 
 > **友情提示**：
 > 本项目为开源分享，非商业产品。把作者当朋友而非客服，沟通效率会更高哦！
 
 <div align="center">
 
-|公众号关注 |
-|:---:|
-| <img src="_image/weixin.png" width="500" title="硅基茶水间"/> |
+| 公众号关注 | QQ 群交流 |
+| :---: | :---: |
+| <img src="_image/weixin.png" width="500" title="硅基茶水间"/> | <img src="_image/qq-group.png" alt="TrendRadar QQ 群二维码，群号 1007671021" width="150"/> |
 
 </div>
+
+<br>
+
+<a name="-支持项目"></a>
+
+### 🧩 作者的另一款工具：SanFrame
+
+<table role="presentation">
+<tr>
+<td width="96" align="center">
+<a href="https://ocr.sandev.cc/zh/"><img src="_image/sanframe-icon.webp" alt="SanFrame" width="72" height="72"></a>
+</td>
+<td align="left">
+<strong>剪贴板与资料管理工作台</strong><br>
+随手截的图、复制的文字和文件引用自动保存在本机并按来源应用打标签，支持图片、文字与文件跨类型组合、备注、搜索命中高亮及关联找回；内置冻结/滚动截图与标注、离线 OCR 与 PDF 批量识别，也可另接模型识别表格和公式。
+<br><br>
+支持将选定资料单向镜像为 Markdown 文件夹交给 Obsidian 等工具使用；通过内置 AI 助手或外部 MCP 查找资料、整理跨类型组合与标签置顶，资料范围、操作权限及本机隐私脱敏（完全屏蔽或仅提供脱敏文字）全部由你掌控。
+<br><br>
+支持 Windows / macOS 局域网一次配对自动连接与按条件选择同步，并可与安卓「SanFrame 传输」互传文字、图片和文件。软件全部功能免费使用，无需账号。
+<br><br>
+<a href="https://ocr.sandev.cc/zh/"><strong>了解 SanFrame →</strong></a>
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -245,11 +260,29 @@
 - **提示**：建议查看【历史更新】，明确具体的【功能内容】
 
 
-### 2026/06/19 - v6.10.0
+### 2026/11/21 - v6.12.0
 
-- **AI 翻译分批处理**：大量标题翻译时自动分批请求，避免单次请求超限导致翻译失败
-- **模块拆分重构**：拆分 context.py 和 \_\_main\_\_.py，AI 筛选流水线独立为 filter_pipeline 模块，职责更清晰、维护更方便
-- **修复飞书来源标签显示**：修复飞书卡片中来源标签和 AI 独立源点速览被 CommonMark 吞掉不显示的问题
+- **新增第三数据源：联网搜索定时追踪**：除了看热榜和 RSS 订阅，现在还可以让 TrendRadar 按你关心的主题（如行业政策、公司动态、政府公告等）定时去全网搜索最新网页内容，独立成区展示，不受热榜关键词和 AI 筛选的过滤限制
+- **更懂内容的质量筛选漏斗**：默认接入 DeepSeek 网页搜索接口（架构可扩展其他搜索引擎），支持用相关性分数、网站权威度、近几天新鲜度和每个主题最多展示条数层层把关，并支持「智能口语提炼」（把自然语言问题自动变成精准搜索词，当天复用不重复花钱）
+- **多渠道推送、AI 专题研判与可视化编辑器同步支持**：联网搜索结果完整接入飞书、钉钉、企微、Telegram、邮件等全部推送渠道；AI 分析新增「联网搜索专题研判」板块；可视化配置编辑器新增 `web_search` 参数区与 `search_queries.txt` 任务双向编辑
+- **HTML 报告视觉与交互全面升级**：全页面采用统一极简中性卡片与零 Emoji 线性图标；热榜每条新闻支持**悬停预览 / 点击固定查看排名变化轨迹折线图与对应时间点**；顶部数据指标支持毛玻璃悬停明细拆解与点击跳转；右下角升级为带阅读进度环的磨砂玻璃悬浮坞与可点击快捷键面板
+- **邮箱推送专项兼容优化**：发送邮件前自动净化脚本、交互按钮与浮层并缩小约 70%+ 体积，避免 Gmail 超 102KB 截断，同时让全部主题和分区纵向完整展开
+
+### 2026/11/21 - mcp-v4.2.0
+
+- **新增 4 个联网搜索 MCP 工具**：AI 客户端现可直接查询历史搜索记录（`get_latest_web_search`）、按关键词检索过往搜索内容（`search_web_history`）、查看联网搜索状态（`get_web_search_status`），以及按需发起实时全网搜索（`live_web_search`）
+- **网页正文读取增强**：`read_article` 工具新增 DeepSeek Fetch 正文抓取支持，AI 需要深读某条搜索结果或新闻原文时可直接获取干净 Markdown 正文
+- **配置资源与云端同步补全**：新增 `config://search-queries` 资源供 AI 读取当前搜索任务；远程存储同步同步支持 `search/{date}.db` 搜索数据库
+
+
+<details>
+<summary>👉 点击展开：<strong>历史更新</strong></summary>
+
+### 2026/10/13 - v6.11.0
+
+- **中英文配置编辑**：可视化编辑器支持中英文切换，并提供英文配置模板，方便按熟悉的语言设置运行参数、关键词和调度规则
+- **更多部署选择**：可选配置 Cloudflare Pages 自动部署，抓取完成后自动发布网页报告；补充基于 `uv` 的本地部署说明，方便在本机运行
+- **抓取与配置稳定性**：RSS 临时请求失败时仅立即重试一次；修复时间解析中的小数秒与时区偏移、全局过滤正则和 AI 自定义参数传递，并避免远程存储检查失败时误建空库
 
 ### 2026/02/09 - mcp-v4.0.0
 
@@ -259,9 +292,11 @@
 - **修复渠道误检测**：ntfy 不再因为默认地址被误报为"已配置"
 - **代码复用优化**：批次处理函数直接复用 trendradar 核心模块，不重复造轮子
 
+### 2026/06/19 - v6.10.0
 
-<details>
-<summary>👉 点击展开：<strong>历史更新</strong></summary>
+- **AI 翻译分批处理**：大量标题翻译时自动分批请求，避免单次请求超限导致翻译失败
+- **模块拆分重构**：拆分 context.py 和 \_\_main\_\_.py，AI 筛选流水线独立为 filter_pipeline 模块，职责更清晰、维护更方便
+- **修复飞书来源标签显示**：修复飞书卡片中来源标签和 AI 独立源点速览被 CommonMark 吞掉不显示的问题
 
 ### 2026/06/02 - v6.9.0
 
@@ -1017,9 +1052,23 @@ frequency_words.txt 文件增加了一个【必须词】功能，使用 + 号
 
 > 💡 RSS 使用与热榜相同的 `frequency_words.txt` 进行关键词过滤
 
+### **联网搜索支持**（v6.12.0 新增）
+
+作为热榜与 RSS 之外的**第三数据源**，联网搜索让你像雇了一位专职助理，按时去全网搜集你关心的特定主题（比如某行业最新政策、竞争对手动态、某个开源项目发布等）：
+
+- **独立成区，不被误过滤**：你主动指定去搜的内容本身就是想看的，结果会单独展示在「联网搜索」专区，**不会再被 `frequency_words.txt` 或 AI 筛选过滤掉**
+- **写法极简，空一行就是一个主题**：在 `config/search_queries.txt` 里直接写想搜的话，空一行就开启下一个主题；还支持 `site:gov.cn`（只看官网）、`-site:`（屏蔽营销号）、`!排除词`、`@数量`（限制条数）、`~7d`（只看近 7 天）等实用小技巧
+- **质量漏斗防刷屏**：单次广召回后按相关性分数（`min_score`）、网站权威度（`min_authority`）和单主题条数上限（`max_items_per_topic`）自动精选高价值内容，并自动跨天去重
+- **口语也能直接搜**：把 `query_mode` 设为 `smart` 后，直接写一句大白话（如「帮我关注低空经济最近一周的国家级政策」），AI 会自动提炼成精准搜索词并当天复用
+- **独立调度与 AI 专题研判**：可在 `timeline.yaml` 里单独控制哪些时段执行联网搜索；开启 AI 分析后还会自动输出「联网搜索专题研判」；可与热榜、RSS 混用，也能**单独只开联网搜索**运行
+
+> 💡 详细配置与快速上手见 [配置详解 - 让程序按时帮我全网搜特定主题](#13-让程序按时帮我全网搜特定主题)
+
 ### **可视化配置编辑器**
 
-提供基于 Web 的图形化配置界面，无需手动编辑 YAML 文件，通过表单即可完成所有配置项的修改与导出。
+提供基于 Web 的图形化配置界面，无需手动编辑 YAML 文件，通过表单即可完成 `config.yaml`、`frequency_words.txt`、`search_queries.txt`（联网搜索任务）和 `timeline.yaml` 的修改与导出。
+
+支持中英文界面切换和英文配置模板，方便按熟悉的语言设置运行参数、关键词和调度规则。
 
 👉 **在线体验**：[https://sansan0.github.io/TrendRadar/](https://sansan0.github.io/TrendRadar/)
 
@@ -1046,8 +1095,8 @@ frequency_words.txt 文件增加了一个【必须词】功能，使用 + 号
 
 | 功能 | 说明 | 默认 |
 |------|------|------|
-| **调度系统** | 按周一到周日逐日编排：为每天分配不同时间段、推送模式和 AI 分析策略。**每个时段可独立设置筛选方式（关键词/AI）和关注方向**，实现不同时间看不同类型新闻。内置 5 种预设（always_on / morning_evening / office_hours / night_owl / custom），也可自定义。支持工作日/周末差异化、跨午夜时段、per-period 去重、时段冲突检测（v6.0.0 + v6.5.0） | morning_evening |
-| **内容顺序配置** | 通过 `display.region_order` 调整各区域（热榜、新增热点、RSS、独立展示区、AI 分析）的显示顺序；通过 `display.regions` 控制各区域是否显示（v5.2.0） | 见配置文件 |
+| **调度系统** | 按周一到周日逐日编排：为每天分配不同时间段、推送模式、联网搜索开关和 AI 分析策略。**每个时段可独立设置筛选方式（关键词/AI）和关注方向**，实现不同时间看不同类型新闻。内置 5 种预设（always_on / morning_evening / office_hours / night_owl / custom），也可自定义。支持工作日/周末差异化、跨午夜时段、per-period 去重、时段冲突检测（v6.0.0 + v6.5.0 + v6.12.0） | morning_evening |
+| **内容顺序配置** | 通过 `display.region_order` 调整各区域（热榜、RSS、联网搜索、新增热点、独立展示区、AI 分析）的显示顺序；通过 `display.regions` 控制各区域是否显示（v5.2.0 + v6.12.0） | 见配置文件 |
 | **显示模式切换** | `keyword`=按关键词分组，`platform`=按平台分组（v4.6.0 新增） | keyword |
 
 > 💡 详细配置教程见 [推送内容怎么显示？](#7-推送内容怎么显示) 和 [什么时候给我推送？](#8-什么时候给我推送)
@@ -1133,18 +1182,18 @@ ai_translation:
 
 > ⚠️ 部分海外媒体内容可能涉及敏感话题，AI 模型可能拒绝翻译，建议根据实际需求筛选订阅源
 
-### **HTML 报告浏览器增强**（v6.6.0 新增）
+### **HTML 报告浏览器增强与邮件兼容**（v6.6.0 新增 · v6.12.0 全面升级）
 
-在浏览器中打开推送的 HTML 报告，自动解锁增强体验（邮件客户端不受影响）：
+在浏览器中打开推送的 HTML 报告，自动解锁现代极简视觉与丰富交互（同时针对邮箱客户端做了专项净化兼容）：
 
-- **宽屏模式**：桌面端自动切换 1200px 宽屏布局，充分利用屏幕空间
-- **Tab 快速切换**：关键词分组和独立展区均支持 Tab 导航，告别长页面翻滚
-- **暗色模式**：一键切换深色主题，自动记住偏好
-- **实时搜索**：按 `/` 唤起搜索框，即时过滤新闻标题
-- **一键复制**：悬停新闻序号即可复制标题和链接
-- **快捷键**：`W` 宽屏、`D` 暗色、`/` 搜索、`?` 查看所有快捷键
+- **统一极简视觉与零 Emoji 图标**：全板块采用纯白发丝边框卡片与柔和语义色微标，亮/暗双模式一致通透，告别杂乱花哨排版
+- **排名变化轨迹与时间点浮层**：悬停或点击每条热榜的「排名胶囊」，即可弹出毛玻璃走势折线图与逐时间点排名变化明细（含脱榜断点标记）
+- **顶部指标悬停详解与联动跳转**：悬停头部三数据源、新增条目与 AI 分析数字可查看完整构成明细，点击直接切换对应分区视图
+- **宽屏分栏与分段滑块导航**：桌面端自动展开 1200px 宽屏布局，支持按热榜 / RSS / 联网搜索 / 独立展示 / 新增 / AI 分析一键切换视图
+- **高效阅读与一键复制**：按 `/` 实时搜索标题与摘要；悬停新闻序号、RSS 卡片、搜索词芯片或 AI 洞察块均可一键复制；右下角磨砂玻璃悬浮坞自带阅读进度环与可点击快捷键面板（`W` 宽屏、`D` 暗色、`/` 搜索、`?` 快捷操作）
+- **邮件客户端专项净化**：发送邮件前自动剥离脚本、死按钮与交互浮层，正文体积缩减约 70%+（远离 Gmail 102KB 截断红线），全部主题与分区纵向完整展开
 
-> 💡 所有增强功能基于渐进增强，邮件客户端仍显示原始 600px 布局，零回归
+> 💡 本地打开网页版保留完整交互；发往邮箱时自动净化为高兼容静态版，互不干扰
 
 ### **灵活存储架构**（v4.0.0 重大更新）
 
@@ -1204,6 +1253,37 @@ ai_translation:
 >
 > ⚠️ 原 GitHub Actions 自动存储功能已下线（该方案曾导致 GitHub 服务器负载过高，影响平台稳定性）。
 
+<a id="cloudflare-deploy"></a>
+
+### ☁️ 自动部署到 Cloudflare Pages（可选 · 国内访问更快）
+
+GitHub Pages 在国内访问较慢，[Cloudflare Pages](https://pages.cloudflare.com/) 的访问速度更友好。配置完成后，GitHub Actions 每次运行都会自动把最新的 `index.html` 推送到 Cloudflare Pages，无需任何手动操作。
+
+> **前置条件**：已完成 [GitHub Actions 部署](#-快速开始) 并能正常生成网页报告。
+
+**① 创建 Cloudflare Pages 项目**
+
+登录 [Cloudflare Dashboard](https://dash.cloudflare.com/) → **Workers & Pages** → **Create** → **Pages** → 选择 **Upload assets（直接上传）**，填写一个项目名称（例如 `trendradar`，请记住它），随意上传一个文件完成首次创建（后续会被 Actions 自动覆盖）。
+
+**② 获取 API Token 与 Account ID**
+
+- **API Token**：右上角头像 → **My Profile** → **API Tokens** → **Create Token** → **Create Custom Token**，权限选择 `Account` → `Cloudflare Pages` → `Edit`，创建后复制 Token（仅显示一次）。
+- **Account ID**：在 **Workers & Pages** 页面右侧栏即可找到（或任意域名 **Overview** 页面右下角）。
+
+**③ 在 GitHub 仓库添加 3 个 Secrets**
+
+进入仓库 `Settings` → `Secrets and variables` → `Actions` → `New repository secret`，依次添加：
+
+| Name（名称） | Secret（值） |
+|:---|:---|
+| `CLOUDFLARE_API_TOKEN` | 上一步创建的 API Token |
+| `CLOUDFLARE_ACCOUNT_ID` | 你的 Cloudflare Account ID |
+| `CLOUDFLARE_PROJECT_NAME` | Cloudflare Pages 项目名（如 `trendradar`） |
+
+配置完成后，下一次 GitHub Actions 运行即会自动部署，访问地址为 `https://<项目名>.pages.dev`。
+
+> 💡 **说明**：三个 Secret 缺任意一个都会自动跳过 Cloudflare 部署，不会影响新闻推送等其它功能；如需绑定自定义域名，可在 Pages 项目的 **Custom domains** 中设置。
+
 ### **减少 APP 依赖**
 
 从"被算法推荐绑架"变成"主动获取自己想要的信息"
@@ -1226,17 +1306,50 @@ ai_translation:
 
 ### 请选择适合你的部署方式
 
-#### 🅰️ 方案一：Docker 部署（推荐 🔥）
+#### Ⓐ 方案一：Docker 部署（推荐 🔥）
 
 * **特点**：比 GitHub Actions 更稳定，数据本地存储（无需配置云存储）
 * **适用**：有自己的服务器、NAS 或长期运行的电脑
 * **注意**：你需要阅读了解下方的基础配置流程，然后跳转到 Docker 教程进行部署。
 
-#### 🅱️ 方案二：GitHub Actions 部署（本章节内容 ⬇️）
+#### Ⓑ 方案二：GitHub Actions 部署（本章节内容 ⬇️）
 
 * **特点**：无服务器，数据存储在 **远程云存储**（推荐配置）
 * **适用**：没有服务器的用户，利用 GitHub 免费资源
 * **注意**：需配置云存储以获得完整体验，且需定期签到续期
+
+<a id="local-deploy"></a>
+
+#### Ⓒ 方案三：本地部署（uv）
+
+* **特点**：直接在本机运行，无需 Docker，适合开发调试或无 Docker 环境的用户
+* **适用**：Windows / Mac / Linux 用户（无需预装 Python，uv 会自动管理）
+* **步骤**：
+
+   **1. 安装 uv**（如已安装可跳过，无需预装 Python）
+
+   ```bash
+   # macOS / Linux
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+
+   # Windows (PowerShell)
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   ```
+
+   **2. 克隆并运行**
+
+   ```bash
+   git clone https://github.com/sansan0/TrendRadar.git
+   cd TrendRadar
+   uv sync          # 自动安装 Python 和项目依赖
+   uv run python -m trendradar
+   ```
+
+   > 💡 **提示**：
+   > - uv 会自动管理 Python 版本，无需手动安装 Python
+   > - Windows 用户也可以双击 `setup-windows.bat` 一键安装依赖
+   > - Mac 用户可使用 `bash setup-mac.sh`
+   > - 运行前请先编辑 `config/config.yaml` 填写推送渠道等配置，参考下方的基础配置流程
 
 ### 1️⃣ 第一步：获取项目代码
 
@@ -3428,19 +3541,92 @@ ai_translation:
 
 </details>
 
+### 13. 让程序按时帮我全网搜特定主题
+
+<details id="web-search-config">
+<summary>👉 点击展开：<strong>开启联网搜索定时追踪（v6.12.0 新增）</strong></summary>
+<br>
+
+#### 联网搜索适合什么场景？
+
+- **热榜**适合看「今天大家都在聊什么」，**RSS** 适合看「固定几个网站的更新」，而**联网搜索**就像雇了一位专职助理，按时去全网主动帮你查某个细分领域的最新动态（例如国家部委新政策、某家公司公告、某个开源项目新版本）。
+- 你在搜索清单里写的内容本身就是主动想看的，所以搜索结果会**单独展示在「联网搜索」专区**，不会被 `frequency_words.txt` 或 AI 筛选误伤过滤掉。
+
+#### 三步快速开启
+
+**第 1 步：准备 API Key**
+
+默认使用 **DeepSeek 原生网页搜索接口**（架构已支持后续扩展其他搜索引擎）：
+- 如果你已经配置了 DeepSeek 的 `AI_API_KEY`，**联网搜索会自动复用它**，不需要额外填一遍。
+- 如果你想单独指定一个搜索专用的 Key，可在 GitHub Secrets / `.env` 中添加 `WEB_SEARCH_API_KEY`（或 `DEEPSEEK_API_KEY`，也可在 `config/config.yaml` 里填入 `web_search.providers.deepseek.api_key`）。
+
+**第 2 步：在 `config/search_queries.txt` 里写你想搜的主题**
+
+打开 `config/search_queries.txt`（也可以直接用可视化配置编辑器在线编辑），**空一行就代表开启一个新的搜索主题**：
+
+```txt
+# 全局屏蔽词或屏蔽网站（所有主题都会自动过滤）
+[GLOBAL_FILTER]
+震惊
+-site:baijiahao.baidu.com
+
+[SEARCH_TOPICS]
+
+# 示例 1：只看政府官网近 14 天的低空经济政策，最多保留 5 条
+[低空经济最新政策]
+低空经济 最新政策 试点 site:gov.cn
+@5
+~14d
+
+# 示例 2：一个主题下写多行查询词，结果会自动合并去重
+[人工智能产业政策]
+人工智能 算力基础设施 国家发改委 工信部 最新政策
+人工智能 行业应用 补贴 试点政策
+@8
+~7d
+
+# 示例 3：只写一行也能直接搜（会自动用这一行当主题名）
+DeepSeek 最新模型 发布 更新
+```
+
+> 💡 **小技巧一览**：`[主题名]` 自定义展示标题；`site:gov.cn` 限定只看某类官网；`-site:域名` 屏蔽不想看的站点；`!排除词` 排除标题或摘要含该词的结果；`@数字` 限制单个主题最多保留几条；`~数字d` 限制只看近几天的新内容（`~0d` 表示不限天数）。
+
+**第 3 步：在 `config/config.yaml` 里打开开关**
+
+```yaml
+web_search:
+  enabled: true                   # 改成 true 即开启（也可用环境变量 WEB_SEARCH_ENABLED=true）
+  provider: "deepseek"            # 默认使用 DeepSeek 搜索
+  query_mode: "direct"            # direct=按原词直接搜 | smart=把长句大白话提炼成搜索词（当天复用）
+  fetch_count: 20                 # 每次先广泛召回 20 条（DeepSeek 按次计费，多拉不额外花钱）
+  max_items_per_topic: 8          # 精选后每个主题最多展示几条，防止刷屏
+  min_score: 0.45                 # 质量门槛（0~1，越高越严格，过滤擦边弱相关网页）
+  min_authority: 0                # 权威度门槛（-1不限，0常规，3权威，4官方）
+  freshness_days: 7               # 默认只看最近 7 天的新内容
+  dedup_days: 7                   # 最近 7 天推过的同一网页不再重复打扰
+```
+
+> 💡 **进阶提示**：
+> - 想省额度？在 `config/timeline.yaml` 里可以只在早晚等特定时段开启 `search: true`，其余时段设为 `false`。
+> - 想让 AI 一起总结搜索结果？在 `config/config.yaml` 中将 `ai_analysis.include_web_search` 保持 `true`，推送末尾会自动多出「联网搜索专题研判」板块。
+> - 也可以关闭 `platforms.enabled` 和 `rss.enabled`，**单独把 TrendRadar 当成定时全网搜索追踪工具来用**。
+
+</details>
+
 <br>
 
 ## ✨ AI 智能分析
 
-TrendRadar v3.0.0 新增了基于 **MCP (Model Context Protocol)** 的 AI 分析功能，让你可以通过自然语言与新闻数据对话，进行深度分析。
+TrendRadar v3.0.0 新增了基于 **MCP (Model Context Protocol)** 的 AI 分析功能，让你可以通过自然语言与新闻数据对话，进行深度分析。**mcp-v4.2.0 起已全面支持联网搜索历史查询、按需实时全网搜索与 DeepSeek 网页正文读取**（共提供 31 个 MCP 工具与 5 个配置资源）。
 
 
 ### ⚠️ 使用前必读
 
 
-**重要提示：AI 功能需要本地新闻数据支持**
+**重要提示：本地分析数据 + 按需实时联网搜索**
 
-AI 分析功能**不是**直接查询网络实时数据，而是分析你**本地已积累的新闻数据**（存储在 `output` 文件夹中）
+- 热榜和 RSS 分析默认查询你**本地已积累的新闻数据**（存储在 `output` 文件夹中，含 `news/`、`rss/`、`search/` 三类数据库）；
+- 如果你配置了 DeepSeek API Key，AI 还可以通过 `live_web_search` 按需发起实时全网搜索，并通过 `read_article`（支持 DeepSeek Fetch）抓取网页完整正文。
 
 
 #### 使用说明：
@@ -3813,7 +3999,9 @@ MCP Inspector 是官方调试工具，用于测试 MCP 连接：
 - https://github.com/sansan0/bilibili-comment-analyzer
 
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sansan0/TrendRadar&type=Date)](https://www.star-history.com/#sansan0/TrendRadar&Date)
+## Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=sansan0/TrendRadar)](https://star-history.dera.page/#sansan0/TrendRadar)
 
 <br>
 

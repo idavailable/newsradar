@@ -53,29 +53,34 @@ def check_model_alive(api_key, model_name):
         return True
 
 def update_yaml_safe(new_model):
-    """精准修改 YAML 第 340 行附近的配置"""
+    """在 ai: 配置段内定位 model 字段并替换为新的 dashscope 模型（不依赖固定行号）"""
     if not os.path.exists(YAML_PATH):
         print(f"Error: {YAML_PATH} 不存在")
         return False
-        
-    with open(YAML_PATH, 'r', encoding='utf-8') as f:
+
+    with open(YAML_PATH, 'r', encoding='utf-8', newline='') as f:
         lines = f.readlines()
-    
-    updated = False
-    # 在 340 行前后 20 行内搜索关键字，提高容错率
-    search_range = range(max(0, 320), min(len(lines), 360)) 
-    for i in search_range:
-        if "model:" in lines[i] and "dashscope/" in lines[i]:
-            # 正则替换引号内的模型路径
-            lines[i] = re.sub(r'(model:\s*")dashscope/[^"]+(")', rf'\1dashscope/{new_model}\2', lines[i])
-            updated = True
+
+    in_ai_section = False
+    for i, line in enumerate(lines):
+        # 进入 ai: 顶级配置段（行首无缩进）
+        if re.match(r'^ai:\s*$', line):
+            in_ai_section = True
+            continue
+        # 遇到下一个顶级配置段则结束搜索
+        if in_ai_section and re.match(r'^[A-Za-z_][A-Za-z0-9_]*:\s*$', line):
             break
-    
-    if updated:
-        with open(YAML_PATH, 'w', encoding='utf-8') as f:
-            f.writelines(lines)
-        return True
+        if in_ai_section and re.search(r'model:\s*["\']?dashscope/', line):
+            lines[i] = re.sub(
+                r'(model:\s*["\']?)dashscope/[^"\'\s]+(["\']?)',
+                rf'\1dashscope/{new_model}\2',
+                line,
+            )
+            with open(YAML_PATH, 'w', encoding='utf-8', newline='') as f:
+                f.writelines(lines)
+            return True
     return False
+
 
 def main():
     api_key = os.getenv("DASHSCOPE_API_KEY")
