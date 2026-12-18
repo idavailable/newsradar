@@ -428,7 +428,7 @@ ai:
   temperature: 1.0                  # 采样温度 (0.0-2.0)
                                     # 注意：部分模型(如 gpt-5)可能要求必须为 1.0，否则会报错
   
-  max_tokens: 5000                  # 最大生成 token 数
+  max_tokens: 16000                 # 最大生成 token 数（配合百炼 1M 免费额度：放宽上限让深度长文完整输出，别让额度随过期作废）
                                     # 注意：如果 API 不支持此参数(报 HTTP 400)，请设为 0 以禁用发送
   # 高级选项
   num_retries: 2                    # 失败重试次数
@@ -457,7 +457,7 @@ ai_analysis:
                                     # follow_report = 跟随 report.mode（默认）
                                     # daily / current / incremental = 强制使用指定模式
 
-  max_news_for_analysis: 150        # 参与分析的新闻数量上限（控制 token 成本的关键项）
+  max_news_for_analysis: 500        # 参与分析的新闻数量上限（热榜+RSS 尽量全量纳入，配合免费额度加快消耗，避免过期浪费）
                                     # 热榜优先占用配额，RSS 用剩余配额，独立展示区不受此限制
 
   include_rss: true                 # 是否包含 RSS 内容进行分析（true=包含, false=不包含）
