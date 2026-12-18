@@ -28,14 +28,11 @@ on:
     #
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     #
-    # 📝 修改运行时间：只改第一个数字（0-59），表示每小时第几分钟运行
-    # 📝 Change time: Only modify the first number (0-59) = minute of each hour
+    # 📝 每日运行时间：cron 使用 UTC 时间（北京时间 = UTC+8）
+    #    "0 12 * * *"  → 每天 UTC 12:00 = 北京时间 20:00 运行一次
+    #    此时命中 timeline 的 evening_summary 时段：当日汇总 daily 模式
     #
-    # 示例 / Examples:
-    #   "15 * * * *"     → 每小时第15分钟 / minute 15 every hour
-    #   "30 0-14 * * *"  → 北京时间 8:00-22:00 每小时第30分钟 / Beijing 8am-10pm
-    #
-    - cron: "33 * * * *"
+    - cron: "0 12 * * *"
 
   workflow_dispatch:
 
@@ -195,16 +192,20 @@ jobs:
             echo "ℹ️ 未配置 Cloudflare Secrets，跳过 Cloudflare Pages 部署"
           fi
 
-      - name: Prepare Cloudflare Pages assets
+      - name: Build archive site from R2
         if: success() && steps.cf_check.outputs.enabled == 'true'
+        env:
+          S3_BUCKET_NAME: ${{ secrets.S3_BUCKET_NAME }}
+          S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
+          S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
+          S3_ENDPOINT_URL: ${{ secrets.S3_ENDPOINT_URL }}
+          S3_REGION: ${{ secrets.S3_REGION }}
         run: |
           if [ ! -f index.html ]; then
             echo "❌ 未找到 index.html，请确认爬虫已生成网页报告"
             exit 1
           fi
-          rm -rf cloudflare_dist
-          mkdir -p cloudflare_dist
-          cp index.html cloudflare_dist/index.html
+          uv run python scripts/archive_site.py
 
       - name: Deploy to Cloudflare Pages
         if: success() && steps.cf_check.outputs.enabled == 'true'
