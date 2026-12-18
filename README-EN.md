@@ -9,6 +9,7 @@ Deploy in <strong>30 seconds</strong> — Say goodbye to endless scrolling, only
 <a href="https://trendradar.sandev.cc/en/" title="TrendRadar Official Website"><strong>🌐 Official Website</strong></a> · <a href="https://trendradar.sandev.cc/en/docs/quick-start/" title="TrendRadar Docs"><strong>📖 Documentation</strong></a> · <a href="https://trendradar.sandev.cc/en/docs/self-hosted-sources/" title="Self-hosted news sources with AI"><strong>AI Self-Hosted Sources</strong></a>
 
 <a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="sansan0%2FTrendRadar | Trendshift" width="250" height="55"/></a>
+<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=sansan0/trendradar&theme=dark" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=sansan0/trendradar" width="196" height="55" /></picture></a>
 
 [![GitHub Stars](https://img.shields.io/github/stars/sansan0/TrendRadar?style=flat-square&logo=github&color=yellow)](https://github.com/sansan0/TrendRadar/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/sansan0/TrendRadar?style=flat-square&logo=github&color=blue)](https://github.com/sansan0/TrendRadar/network/members)
@@ -143,12 +144,6 @@ After communication, the author indicated no concerns about server pressure, but
 
 ## 🪄 Sponsors
 
-> **[DeepSider API](https://www.deepsiderapi.com/?utm_source=trendradar)** provides unified access to leading AI models, including GPT, Claude, Gemini, and DeepSeek, through a single API key. It uses official channels from major providers, with no account pools or reverse-engineered APIs. Pay-as-you-go billing and real-time usage monitoring make it easy to add AI to your automated workflows.
-
-<a href="https://www.deepsiderapi.com/?utm_source=trendradar"><img src="_image/banner-deepsider.webp" alt="DeepSider API: one API key connects leading AI models worldwide; official channels from major providers, with no account pools or reverse-engineered APIs" width="100%"></a>
-
-<br>
-
 <p align="center">
 <a href="https://trendradar.sandev.cc/en/sponsors/">Interested in sponsoring? View sponsorship and partnership details</a>
 </p>
@@ -192,17 +187,17 @@ This contributes to the sustainable maintenance of the project and the growth of
 <a href="https://ocr.sandev.cc/en/"><img src="_image/sanframe-icon.webp" alt="SanFrame" width="72" height="72"></a>
 </td>
 <td align="left">
-<strong>A workspace for your clipboard and collected material</strong><br>
-Keep everyday screenshots, copied text, and file references locally on your computer with automatic source-app tags, mixed-type groups across images, text, and files, notes, highlighted search snippets, and related records. Includes frozen/scrolling capture with annotation, offline OCR, batch PDF recognition, and optional models for tables and formulas.
+<strong>Clipboard &amp; Material Workspace · Major UI Redesign</strong><br>
+Fresh off a full-interface overhaul: collapsible sidebar, waterfall &amp; six group views, Quick Picker (<code>Win+V</code> / <code>⌘+⌥+V</code>), sharp Space Quick Peek, and local-only Notes &amp; Plans workspaces. Keeps screenshots, copied text and file references locally with crop/annotation, offline &amp; in-image OCR, offline document previews and batch PDF recognition.
 <br><br>
-Mirror selected records and images one-way to a Markdown folder for tools like Obsidian. Use the built-in AI assistant or external MCP clients to search material and organize mixed-type groups, tags, and pins—while you control access scope, permissions, and local privacy (block private records or share redacted text only).
-<br><br>
-Pair Windows and macOS computers once to reconnect automatically on your local network with rule-based selective sync, and exchange text, images, and files with the SanFrame Transfer Android app. All features are free to use, with no account required.
+Opt into the multi-provider AI assistant (including keyless local Ollama), external MCP, partial image blur and one-way Markdown mirroring for Obsidian (all off by default), plus Windows/macOS LAN sync and Android transfer. All built-in features are free without an account (optional online APIs follow provider billing).
 <br><br>
 <a href="https://ocr.sandev.cc/en/"><strong>Explore SanFrame →</strong></a>
 </td>
 </tr>
 </table>
+
+<a href="https://ocr.sandev.cc/en/"><img src="_image/sanframe-waterfall.jpg" alt="SanFrame major UI redesign: collapsible sidebar and waterfall workspace" width="100%"></a>
 
 <br>
 
@@ -1010,7 +1005,9 @@ As TrendRadar's **third data source** alongside hotlists and RSS feeds, Web Sear
 
 ### **Visual Configuration Editor**
 
-A web-based graphical configuration interface — no need to manually edit YAML files. Complete edits and exports for `config.yaml`, `frequency_words.txt`, `search_queries.txt` (web search topics), and `timeline.yaml` through simple forms.
+In Guided mode, try changing one news source or keyword and copy the corresponding file into your project. Return to the same browser to resume that step. Open **Changes & restore** to compare your edits with the bundled defaults.
+
+Pro mode lets you edit all seven files side by side, including the main settings, timeline, keyword rules, search topics and three AI text files. Select a field or text section in the source to locate its form control. Edits in the form update the source.
 
 Switch between Chinese and English and use English configuration templates to set application options, keywords, and schedules in your preferred language.
 
@@ -3992,7 +3989,13 @@ Any client supporting Model Context Protocol can connect to TrendRadar:
 
 ## Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=sansan0/TrendRadar)](https://star-history.dera.page/#sansan0/TrendRadar)
+<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
+ </picture>
+</a>
 
 <br>
 

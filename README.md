@@ -9,6 +9,7 @@
 <a href="https://trendradar.sandev.cc/zh/" title="TrendRadar 官方网站"><strong>🌐 官方网站</strong></a> · <a href="https://trendradar.sandev.cc/zh/docs/quick-start/" title="TrendRadar 官网文档"><strong>📖 官网文档</strong></a> · <a href="https://trendradar.sandev.cc/zh/docs/self-hosted-sources/" title="AI 自建热榜数据源"><strong>AI 自建热榜数据源</strong></a>
 
 <a href="https://trendshift.io/repositories/14726?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-14726" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/14726/monthly" alt="sansan0%2FTrendRadar | Trendshift" width="250" height="55"/></a>
+<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=sansan0/trendradar&theme=dark" /><img alt="Star History Rank" src="https://api.star-history.com/badge?repo=sansan0/trendradar" width="196" height="55" /></picture></a>
 
 
 [![GitHub Stars](https://img.shields.io/github/stars/sansan0/TrendRadar?style=flat-square&logo=github&color=yellow)](https://github.com/sansan0/TrendRadar/stargazers)
@@ -191,12 +192,6 @@
 
 ## 🪄 赞助商
 
-> **[DeepSider API](https://www.deepsiderapi.com/?utm_source=trendradar)** 提供统一的 AI API 接入服务，一个 API Key 即可调用 GPT、Claude、Gemini、DeepSeek 等主流模型。非号池，非逆向，大厂官方渠道。支持按量计费与实时用量监控，方便为你的自动化工作流接入 AI。
-
-<a href="https://www.deepsiderapi.com/?utm_source=trendradar"><img src="_image/banner-deepsider.webp" alt="DeepSider API：一个 API Key，连接全球主流 AI 模型；非号池，非逆向，大厂官方渠道" width="100%"></a>
-
-<br>
-
 <p align="center">
 <a href="https://trendradar.sandev.cc/zh/sponsors/">有意赞助？点击查看赞助与合作详情</a>
 </p>
@@ -237,20 +232,20 @@
 <table role="presentation">
 <tr>
 <td width="96" align="center">
-<a href="https://ocr.sandev.cc/zh/"><img src="_image/sanframe-icon.webp" alt="SanFrame" width="72" height="72"></a>
+<a href="https://ocr.sandev.cc/"><img src="_image/sanframe-icon.webp" alt="SanFrame" width="72" height="72"></a>
 </td>
 <td align="left">
-<strong>剪贴板与资料管理工作台</strong><br>
-随手截的图、复制的文字和文件引用自动保存在本机并按来源应用打标签，支持图片、文字与文件跨类型组合、备注、搜索命中高亮及关联找回；内置冻结/滚动截图与标注、离线 OCR 与 PDF 批量识别，也可另接模型识别表格和公式。
+<strong>剪贴板与资料管理工作台 · 全新界面大改版</strong><br>
+迎来覆盖整个界面的重大升级：可折叠侧栏、瀑布流与六视图组合、快捷选择浮窗（<code>Win+V</code> / <code>⌘+⌥+V</code>）、高清空格速览，以及仅留本机的「笔记」与「计划」工作区。截图、复制内容与文件引用自动留存本机，内置标注裁剪、离线与图内 OCR、离线文档预览及 PDF 批量识别。
 <br><br>
-支持将选定资料单向镜像为 Markdown 文件夹交给 Obsidian 等工具使用；通过内置 AI 助手或外部 MCP 查找资料、整理跨类型组合与标签置顶，资料范围、操作权限及本机隐私脱敏（完全屏蔽或仅提供脱敏文字）全部由你掌控。
+支持多模型 AI 助手（含本地免密钥 Ollama）、外部 MCP、图片局部打码与 Obsidian 单向 Markdown 镜像（均默认关闭，按授权运行）；支持 Windows / macOS 局域网同步及安卓端互传。内置功能全部免费、无需账号（自配第三方在线服务按服务商计费）。
 <br><br>
-支持 Windows / macOS 局域网一次配对自动连接与按条件选择同步，并可与安卓「SanFrame 传输」互传文字、图片和文件。软件全部功能免费使用，无需账号。
-<br><br>
-<a href="https://ocr.sandev.cc/zh/"><strong>了解 SanFrame →</strong></a>
+<a href="https://ocr.sandev.cc/"><strong>了解 SanFrame →</strong></a>
 </td>
 </tr>
 </table>
+
+<a href="https://ocr.sandev.cc/"><img src="_image/sanframe-waterfall.jpg" alt="SanFrame 全新界面大改版：可折叠侧栏与真瀑布流工作台" width="100%"></a>
 
 <br>
 
@@ -1066,7 +1061,9 @@ frequency_words.txt 文件增加了一个【必须词】功能，使用 + 号
 
 ### **可视化配置编辑器**
 
-提供基于 Web 的图形化配置界面，无需手动编辑 YAML 文件，通过表单即可完成 `config.yaml`、`frequency_words.txt`、`search_queries.txt`（联网搜索任务）和 `timeline.yaml` 的修改与导出。
+首次使用可以在引导模式改一个新闻来源或关键词，复制对应文件到项目里试跑。回到同一浏览器可接着上次的步骤编辑，也能在「改动与恢复」中对照初始配置。
+
+专业模式可对照编辑主配置、时间线、关键词、搜索主题和三份 AI 文本，共七个文件。选中源码中的字段或段落，右侧表单会跟随定位。修改表单也会同步写回源码。
 
 支持中英文界面切换和英文配置模板，方便按熟悉的语言设置运行参数、关键词和调度规则。
 
@@ -4001,7 +3998,13 @@ MCP Inspector 是官方调试工具，用于测试 MCP 连接：
 
 ## Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=sansan0/TrendRadar)](https://star-history.dera.page/#sansan0/TrendRadar)
+<a href="https://www.star-history.com/?type=date&repos=sansan0%2Ftrendradar">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sansan0/trendradar&type=date&legend=top-left" />
+ </picture>
+</a>
 
 <br>
 
