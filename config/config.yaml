@@ -280,9 +280,10 @@ display:
   # 独立展示区：将指定平台/RSS 完整展示，不受关键词过滤
   # 推送展示由 regions.standalone 控制，AI 分析由 ai_analysis.include_standalone 控制
   standalone:
-    platforms: ["zhihu", "wallstreetcn-hot"]     # 热榜平台 ID 列表（如 ["zhihu", "weibo"]）
+    platforms: ["toutiao", "wallstreetcn-hot", "thepaper", "bilibili-hot-search", "cls-hot", "ifeng", "zhihu"]
+                                                 # 热榜平台 ID 列表：纳入全部 7 个平台的完整榜单供 AI 交叉验证（regions.standalone 仍为 false，不额外占推送版面）
     rss_feeds: []                                # RSS 源 ID 列表（如 ["hacker-news"]）
-    max_items: 20                                # 每个源最多展示条数（0=不限制）
+    max_items: 50                                # 每个源最多纳入条数（0=不限制）
 
 
 # ===============================================================
@@ -423,7 +424,7 @@ ai:
                                     #    这样几乎任何服务商都能接入。
 
 
-  timeout: 120                      # 请求超时（秒）
+  timeout: 240                      # 请求超时（秒）；长文深度分析输出变长，适当放宽避免被 120s 截断
 
   temperature: 1.0                  # 采样温度 (0.0-2.0)
                                     # 注意：部分模型(如 gpt-5)可能要求必须为 1.0，否则会报错
