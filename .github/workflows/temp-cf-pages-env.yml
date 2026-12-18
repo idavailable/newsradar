@@ -1,0 +1,25 @@
+name: temp-cf-pages-env
+on: workflow_dispatch
+jobs:
+  env:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List env names
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          curl -s -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/nextchat" -o p.json
+          python3 - <<'PY'
+          import json
+          d=json.load(open('p.json'))
+          if not d.get('success'):
+              print('ERR', json.dumps(d)[:500]); raise SystemExit
+          r=d['result']
+          print('name', r.get('name'), 'subdomain', r.get('subdomain'), 'prod_branch', r.get('production_branch'))
+          for k,v in (r.get('deployment_configs') or {}).items():
+              ev=v.get('env_vars') or {}
+              sc=v.get('secrets') or {}
+              print(k, 'env_vars:', sorted(ev.keys()), 'secrets:', sorted(sc.keys()))
+          print('domains', r.get('domains'))
+          PY
